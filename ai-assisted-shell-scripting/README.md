@@ -55,6 +55,16 @@ available to your Groq account:
 export GROQ_MODEL="your-available-model"
 ```
 
+To analyse saved metrics instead of the current host (for example the
+incident sample used in `SCENARIO.md`), and to see the exact request without
+sending it:
+
+```bash
+./ai_health_check.sh --metrics-file sample_metrics_degraded.json --dry-run
+./ai_health_check.sh --metrics-file sample_metrics_degraded.json
+./ai_health_check.sh --dry-run          # live metrics, nothing sent, no key needed
+```
+
 Use `./ai_health_check.sh --help` for command usage.
 
 ## How AI helps in this workflow

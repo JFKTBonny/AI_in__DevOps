@@ -1,0 +1,21 @@
+2026-12-16 13:59:40 INFO checkout-api 2.4.0 serving traffic
+2026-12-16 14:00:00 INFO Deployment checkout-api version 2.4.1 completed
+2026-12-16 14:00:12 INFO API request received: POST /order
+2026-12-16 14:01:05 WARNING Database connection pool at 80%
+2026-12-16 14:02:30 INFO Transaction committed
+2026-12-16 14:03:10 WARNING P95 latency above 1000ms
+2026-12-16 14:04:31 ERROR Request failed while waiting for database connection
+2026-12-16 14:04:38 ERROR Request failed while waiting for database connection
+2026-12-16 14:04:44 ERROR Database query timed out after 3000ms
+2026-12-16 14:04:51 ERROR Request failed while waiting for database connection
+2026-12-16 14:04:57 ERROR Database query timed out after 3000ms
+2026-12-16 14:05:12 CRITICAL HTTP 5xx rate exceeded alert threshold
+2026-12-16 14:06:00 ERROR Retry limit reached for order lookup
+2026-12-16 14:07:15 INFO Transaction committed
+2026-12-16 14:08:37 WARNING Retry limit reached for order lookup
+2026-12-16 14:10:02 INFO API request received: POST /order
+2026-12-16 14:10:40 INFO Transaction committed
+2026-12-16 14:11:05 INFO API request received: GET /health
+2026-12-16 14:12:20 INFO Transaction committed
+2026-12-16 14:13:45 INFO API request received: POST /order
+not a log line

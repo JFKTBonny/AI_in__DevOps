@@ -21,11 +21,14 @@ for log in logs:
 df = pd.DataFrame(data, columns=["timestamp", "level", "message"])
 
 # Convert timestamp to datetime format for sorting
-df["timestamp"] = pd.to_datetime(df["timestamp"])
+df["timestamp"] = pd.to_datetime(df["timestamp"], errors="coerce")
 
 # Assign numeric scores to log levels
 level_mapping = {"INFO": 1, "WARNING": 2, "ERROR": 3, "CRITICAL": 4}
 df["level_score"] = df["level"].map(level_mapping)
+
+# Drop lines whose timestamp or level could not be parsed
+df = df.dropna(subset=["timestamp", "level_score"])
 
 # Add message length as a new feature
 df["message_length"] = df["message"].apply(len)

@@ -1,0 +1,20 @@
+{
+  "uptime": "up 41 days, 3 hours, 12 minutes",
+  "load_average_1_5_15_minutes": "11.84 9.20 3.15",
+  "cpu_cores": 4,
+  "memory": {
+    "total_bytes": 8589934592,
+    "used_bytes": 7945689497,
+    "available_bytes": 386547056
+  },
+  "root_filesystem": {
+    "total_bytes": 53687091200,
+    "used_bytes": 50465865728,
+    "available_bytes": 3221225472,
+    "used_percent": "94%"
+  },
+  "service": {
+    "name": "checkout-api",
+    "state": "active"
+  }
+}

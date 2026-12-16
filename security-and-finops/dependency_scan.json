@@ -1,0 +1,35 @@
+{
+  "scanner": "example-scanner 3.2 (synthetic)",
+  "scanned_at": "2026-12-17T09:00:00Z",
+  "service": "checkout-api",
+  "image": "checkout-api:2.4.2",
+  "findings": [
+    {
+      "id": "EXAMPLE-2026-0142",
+      "package": "example-lib",
+      "installed_version": "1.4.0",
+      "fixed_version": "1.6.0",
+      "severity": "HIGH",
+      "scope": "runtime",
+      "summary": "Request smuggling in HTTP header parsing"
+    },
+    {
+      "id": "EXAMPLE-2026-0077",
+      "package": "example-yaml",
+      "installed_version": "5.3",
+      "fixed_version": "5.4",
+      "severity": "CRITICAL",
+      "scope": "dev-only (test fixtures)",
+      "summary": "Unsafe load of untrusted YAML"
+    },
+    {
+      "id": "EXAMPLE-2025-0991",
+      "package": "example-dateutil",
+      "installed_version": "2.8.1",
+      "fixed_version": null,
+      "severity": "MEDIUM",
+      "scope": "runtime",
+      "summary": "Regular-expression denial of service in date parsing"
+    }
+  ]
+}

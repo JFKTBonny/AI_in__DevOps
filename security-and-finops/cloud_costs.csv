@@ -1,0 +1,6 @@
+resource,environment,owner_tag,cost_prev_month_usd,cost_this_month_usd,status,notes
+test-runner-03,test,ci-platform,24,82,running,
+checkout-db-prod,prod,payments-platform,610,655,running,
+vol-0a1b2c3d,test,,0,38,available,unattached block volume
+checkout-api-prod-nodes,prod,payments-platform,1200,1290,running,
+load-test-cluster,test,payments-platform,0,410,running,created 2026-12-16

@@ -1,0 +1,5 @@
+# Everything needed to run the repo-wide test suite offline.
+# (ollama / google-genai are faked in tests, so they are not required here.)
+pytest
+pandas
+scikit-learn
